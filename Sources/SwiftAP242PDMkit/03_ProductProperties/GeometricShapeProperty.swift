@@ -31,6 +31,18 @@ public func shapeDefinitionRepresentations(
 	return Set( instances.map{$0.pRef} )
 }
 
+/// Obtains all shape representations in a schema instance (3.2.1.3).
+/// - Parameter domain: The schema instance to search within.
+/// - Returns: All shape representations found as a set of persistent references.
+/// 
+/// # Reference
+/// 3.2.1 Geometric Shape Property;
+/// 3.2.1.3 shape_representation;
+/// 
+/// Usage Guide for the STEP PDM Schema V1.2;
+/// Release 4.3, Jan. 2002;
+/// PDM Implementor Forum
+///
 public func shapeRepresentations(
   in domain: SDAIPopulationSchema.SchemaInstance?
 ) -> Set<apPDM.eSHAPE_REPRESENTATION.PRef>

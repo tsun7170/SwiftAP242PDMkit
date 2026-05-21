@@ -80,18 +80,29 @@ public func sourceProperties(
 
 
 
-/// obtains the file location info of a given document file, according to the recommended practice (RPER 2.1)
-/// - Parameter documentFile: document file
-/// - Returns: file location info
+/// Obtains the file location information for a given document file, following the recommended practice (RPER 2.1).
+///
+/// This function resolves the physical location(s) of a referenced document file according to its associated 
+/// external identification assignments and the provided context. If external identification assignments 
+/// exist, it uses them to determine the file locations, otherwise it falls back to the document file's ID.
+/// The mechanism supports external reference resolution through an optional resolver.
+///
+/// - Parameters:
+///   - documentFile: The document file entity for which the file location is to be determined.
+///   - base: The base URL to resolve relative paths against.
+///   - parent: The parent `DocumentSourceProperty` representing the referencing context.
+///   - resolver: An optional external reference resolver for custom resolution mechanisms.
+/// - Returns: An array of `DocumentSourceProperty` instances, each describing a resolved file location.
 /// 
 /// # Reference
+/// 9.6 Document source property;
+///
 /// 2.1 Placement of the file name;
-/// 
-/// Recommended Practices for External References; 
-/// with References to the PDM Schema Usage Guide; 
+/// Recommended Practices for External References;
+/// with References to the PDM Schema Usage Guide;
 /// Release 2.1, Jan. 19, 2005;
 /// PDM Implementor Forum
-///
+/// 
 public func fileLocations(
 	of documentFile: apPDM.eDOCUMENT_FILE.PRef?,
   base: URL,

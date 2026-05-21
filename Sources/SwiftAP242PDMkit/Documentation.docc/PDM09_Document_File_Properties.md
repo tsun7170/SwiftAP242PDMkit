@@ -27,7 +27,7 @@ PDM Schema document properties can be associated to representations of documents
 - ``sourceProperties(of:)-(apPDM.ePRODUCT_DEFINITION.PRef?)``
 - ``sourceProperties(of:)-(apPDM.sEXTERNAL_IDENTIFICATION_ITEM?)``
 
-- ``fileLocations(of:)-(apPDM.eDOCUMENT_FILE.PRef)``
+- ``fileLocations(of:base:parent:resolver:)``
 - ``documentFormat(of:)-(apPDM.eDOCUMENT_FILE.PRef?)``
 
 ### 9.7 Additional Document Properties

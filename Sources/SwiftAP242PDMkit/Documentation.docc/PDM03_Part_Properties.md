@@ -32,6 +32,7 @@ A special case of part properties is that of the part shape property - a represe
 
 ### 3.2.1 Geometric Shape Property
 - ``shapeDefinitionRepresentations(in:)-(SDAIPopulationSchema.SchemaInstance?)``
+- ``shapeRepresentations(in:)``
 - ``shape(of:)-(apPDM.ePRODUCT_DEFINITION.PRef?)``
 - ``representations(of:)-(apPDM.ePRODUCT_DEFINITION_SHAPE.PRef?)``
 - ``shapeDefinition(of:)-(apPDM.eSHAPE_REPRESENTATION.PRef?)``
