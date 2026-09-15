@@ -20,7 +20,11 @@ let package = Package(
 	targets: [
 		.target(
 			name: "SwiftAP242PDMkit",
-			dependencies: ["SwiftSDAIcore", "SwiftSDAIap242ed4"]),
+			dependencies: ["SwiftSDAIcore", "SwiftSDAIap242ed4"],
+      swiftSettings: [
+        .swiftLanguageMode(.v6)
+      ]
+    ),
 		.testTarget(
 			name: "SwiftAP242PDMkitTests",
 			dependencies: ["SwiftAP242PDMkit"]),
