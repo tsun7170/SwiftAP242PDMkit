@@ -16,8 +16,8 @@ let package = Package(
 			targets: ["SwiftAP242PDMkit"]),
 	],
 	dependencies: [
-		.package(url: "https://github.com/tsun7170/SwiftSDAIcore", from: "2.2.0"),
-		.package(url: "https://github.com/tsun7170/SwiftSDAIap242ed4", from: "2.2.0"),
+		.package(url: "https://github.com/tsun7170/SwiftSDAIcore", from: "2.3.0"),
+		.package(url: "https://github.com/tsun7170/SwiftSDAIap242ed4", from: "2.3.0"),
 	],
 	targets: [
 		.target(
