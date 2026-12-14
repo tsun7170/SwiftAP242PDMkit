@@ -1,5 +1,8 @@
 # SwiftAP242PDMkit
 
+[![](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Ftsun7170%2FSwiftAP242PDMkit%2Fbadge%3Ftype%3Dswift-versions)](https://swiftpackageindex.com/tsun7170/SwiftAP242PDMkit)
+[![](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Ftsun7170%2FSwiftAP242PDMkit%2Fbadge%3Ftype%3Dplatforms)](https://swiftpackageindex.com/tsun7170/SwiftAP242PDMkit)
+
 PDM schema recommended practices implementation using AP242.
 
 by Tsutomu Yoshida, Minokamo Japan.
