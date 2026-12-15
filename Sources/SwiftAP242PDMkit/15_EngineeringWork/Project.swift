@@ -7,7 +7,8 @@
 //
 
 import Foundation
-import SwiftSDAIcore
+public import SwiftSDAIcore
+public import SwiftSDAIapPDM
 
 
 

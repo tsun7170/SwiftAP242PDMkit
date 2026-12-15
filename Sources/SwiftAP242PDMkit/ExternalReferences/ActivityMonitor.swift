@@ -7,7 +7,7 @@
 //
 
 import Foundation
-import SwiftSDAIcore
+public import SwiftSDAIcore
 
 extension ExternalReferenceLoader {
   /// A progress and event monitor for loading operations involving external references.

@@ -6,8 +6,9 @@
 //  Copyright © 2021 Tsutomu Yoshida, Minokamo, Japan. All rights reserved.
 //
 
-import Foundation
-import SwiftSDAIcore
+public import Foundation
+public import SwiftSDAIcore
+public import SwiftSDAIapPDM
 
 
 

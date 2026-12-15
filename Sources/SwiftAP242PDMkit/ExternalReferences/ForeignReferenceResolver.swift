@@ -6,8 +6,8 @@
 //  Copyright © 2021 Tsutomu Yoshida, Minokamo, Japan. All rights reserved.
 //
 
-import Foundation
-import SwiftSDAIcore
+public import Foundation
+public import SwiftSDAIcore
 
 extension ExternalReferenceLoader {
   /// An open class for resolving references to external resources

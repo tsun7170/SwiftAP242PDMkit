@@ -6,8 +6,9 @@
 //  Copyright © 2021 Tsutomu Yoshida, Minokamo, Japan. All rights reserved.
 //
 
-import Foundation
-import SwiftSDAIcore
+public import Foundation
+public import SwiftSDAIcore
+import SwiftSDAIapPDM
 
 
 /// An actor responsible for loading and resolving external references to STEP P21 exchange data files,

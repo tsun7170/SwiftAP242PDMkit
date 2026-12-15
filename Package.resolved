@@ -1,0 +1,24 @@
+{
+  "originHash" : "bec05e3e1b123077290109bbfeeac6fbf5a818652618f271da5e4234d502c45d",
+  "pins" : [
+    {
+      "identity" : "swiftsdaiap242ed4",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/tsun7170/SwiftSDAIap242ed4",
+      "state" : {
+        "revision" : "cb2d8262936984895ec4b5faf0936a8e9d47ac44",
+        "version" : "2.3.0"
+      }
+    },
+    {
+      "identity" : "swiftsdaicore",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/tsun7170/SwiftSDAIcore",
+      "state" : {
+        "revision" : "f5c3b6e424418c30138c063bc08b76ccacec770f",
+        "version" : "2.3.0"
+      }
+    }
+  ],
+  "version" : 3
+}

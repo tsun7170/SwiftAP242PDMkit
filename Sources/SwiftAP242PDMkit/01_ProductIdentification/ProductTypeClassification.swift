@@ -7,7 +7,8 @@
 //
 
 import Foundation
-import SwiftSDAIcore
+public import SwiftSDAIcore
+public import SwiftSDAIapPDM
 
 
 /// obtains all product categories contained in the schema instance (1.1.3)(2)

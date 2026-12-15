@@ -7,7 +7,8 @@
 //
 
 import Foundation
-import SwiftSDAIcore
+public import SwiftSDAIcore
+public import SwiftSDAIapPDM
 
 
 /// obtains all shape definition representations in a schema instance (3.2.1.2)

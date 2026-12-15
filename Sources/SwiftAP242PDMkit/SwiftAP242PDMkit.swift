@@ -5,10 +5,13 @@
 //  Created by Yoshida on 2026/03/02.
 //
 
-import Foundation
+//import Foundation
 
-@_exported public import SwiftSDAIap242ed4
+//public import SwiftSDAIapPDM
 
-public typealias apPDM = ap242ed4
+//public typealias apPDM = ap242ed4
 
 
+/*
+ apPDM definition is moved to SwiftSDAIapPDM/export_shim.swift
+ */

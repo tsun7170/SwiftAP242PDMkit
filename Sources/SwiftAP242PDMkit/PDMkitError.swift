@@ -7,7 +7,8 @@
 //
 
 import Foundation
-import SwiftSDAIcore
+public import SwiftSDAIcore
+public import SwiftSDAIapPDM
 
 
 /// An enumeration representing errors that can occur within the PDMkit domain.
