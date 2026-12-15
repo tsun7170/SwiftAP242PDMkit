@@ -46,19 +46,40 @@ extension ExternalReferenceLoader {
 			case referenceUnknown
 		}
 
+    /// Resolves and normalizes an external reference specification by
+    /// consolidating its components with optional inheritance from a parent reference.
+    ///
+    /// This method produces a `DocumentSourceProperty` by applying the following resolution rules:
+    /// - If `path` is provided and non-empty, it is used as-is; otherwise, it inherits `parent.path` if available.
+    /// - If `mechanism` is provided and non-empty, it is used as-is; otherwise, it inherits `parent.mechanism` if available.
+    /// - `fileName` and `base` are used as provided without modification.
+    ///
+    /// Use this method to standardize references found in Part 21 (STEP) files,
+    /// ensuring that missing attributes can be inherited from a parent context
+    /// (e.g., a containing document or assembly) before further evaluation or loading.
+    ///
+    /// - Parameters:
+    ///   - fileName: The file name of the external resource (e.g., "part.stp").
+    ///   - path: An optional path or location string. If `nil` or empty, the value is inherited from `parent.path` when available.
+    ///   - mechanism: An optional mechanism string describing how the reference should be interpreted
+    ///                (e.g., "URL" or "external document id and location").
+    ///                If `nil` or empty, the value is inherited from `parent.mechanism` when available.
+    ///   - base: The base URL used to resolve relative locations or to provide context for the reference.
+    ///   - parent: An optional parent reference whose `path` and `mechanism` can be inherited when not provided explicitly.
+    /// - Returns: A `DocumentSourceProperty` representing the resolved external reference, suitable for disposition checks and loading.
     open func resolveExternalReference(
       fileName: String,
       path: String?,
       mechanism: String?,
       base: URL,
-      parent: DocumentSourceProperty
+      parent: DocumentSourceProperty?
     ) -> DocumentSourceProperty
     {
       let resolvedPath: String?
       if let path, !path.isEmpty {
         resolvedPath = path
       }
-      else if let path = parent.path {
+      else if let path = parent?.path {
         resolvedPath = path
       }
       else {
@@ -69,7 +90,7 @@ extension ExternalReferenceLoader {
       if let mechanism, !mechanism.isEmpty {
         resolvedMechanism = mechanism
       }
-      else if let mechanism = parent.mechanism {
+      else if let mechanism = parent?.mechanism {
         resolvedMechanism = mechanism
       }
       else {

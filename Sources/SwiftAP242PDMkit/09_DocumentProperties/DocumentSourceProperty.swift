@@ -106,8 +106,8 @@ public func sourceProperties(
 public func fileLocations(
 	of documentFile: apPDM.eDOCUMENT_FILE.PRef?,
   base: URL,
-  parent: DocumentSourceProperty,
-  resolver: ExternalReferenceLoader.ForeignReferenceResolver?
+  parent: DocumentSourceProperty? = nil,
+  resolver: ExternalReferenceLoader.ForeignReferenceResolver? = nil
 ) -> [DocumentSourceProperty]
 {
 	let AEIAs = sourceProperties(of: documentFile)
